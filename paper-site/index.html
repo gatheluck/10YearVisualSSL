@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="legacy-board-links.js"></script><script defer src="history-data.js?v=b179a62c5b"></script><script defer src="film-data.js?v=a1a102dbb8"></script><script defer src="history-film.js?v=aa19a81076"></script><title>Overview · Vision Baselines</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="research.css"><link rel="stylesheet" href="study.css"><script defer src="extended-data.js"></script><script defer src="figure-five-vector.js"></script><script defer src="figure-five.js"></script><script defer src="rank-preview.js?v=c2eb1e6cfe"></script><link rel="stylesheet" href="publication.css?v=b811ab92b3"><script defer src="citation.js"></script></head>
+<script src="legacy-board-links.js"></script><script defer src="history-data.js?v=b179a62c5b"></script><script defer src="film-data.js?v=01c7793222"></script><script defer src="history-film.js?v=03a9bd9ea0"></script><title>Overview · Vision Baselines</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="research.css?v=e6c500b313"><link rel="stylesheet" href="study.css"><script defer src="extended-data.js"></script><script defer src="figure-five-vector.js"></script><script defer src="figure-five.js?v=d336f524c1"></script><script defer src="sources.js"></script><script defer src="ranking-families.js"></script><script defer src="rank-records.js?v=59faa88a80"></script><script defer src="rank-preview.js?v=49f5392e6e"></script><link rel="stylesheet" href="publication.css?v=c47aec1820"><script defer src="citation.js"></script></head>
 <body id="overview"><a href="#study" class="skip">Skip to content</a><header>
       <div class="wrap nav">
         <a class="brand" href="index.html"
@@ -15,28 +15,72 @@
     </header><main class="wrap study" id="study"><section class="study-hero paper-cover"><div class="hero-intro">
 <div class="hero-copy">
 <h1>Revisiting Vision Model Baselines <em>in the Deep Learning Era</em></h1>
-<ul class="paper-authors" role="list" aria-label="Authors">
-  <li>Hirokatsu Kataoka</li><li>Kohsuke Ide</li><li>Yoshihiro Fukuhara</li><li>Shumpei Takezaki</li><li>Nakamasa Inoue</li><li>Yuki M Asano</li><li>Christian Rupprecht</li>
-</ul>
+<section class="paper-attribution" id="authors" aria-labelledby="authors-heading">
+  <h2 class="sr" id="authors-heading">Authors and related project</h2>
+  <ul class="paper-authors" role="list" aria-label="Authors">
+    <li><a href="https://hirokatsukataoka.net/">Hirokatsu Kataoka</a></li>
+    <li><a href="https://kohsukeide.github.io/">Kohsuke Ide</a></li>
+    <li><a href="https://gatheluck.net/home/">Yoshihiro Fukuhara</a></li>
+    <li><a href="https://shumpei-takezaki.github.io/">Shumpei Takezaki</a></li>
+    <li><a href="https://strdb.s.isct.ac.jp/html/100001739_en.html">Nakamasa Inoue</a></li>
+    <li><a href="https://yukimasano.github.io/">Yuki M Asano</a></li>
+    <li><a href="https://www.cs.ox.ac.uk/people/christian.rupprecht/">Christian Rupprecht</a></li>
+  </ul>
+  <p class="related-project"><span>Related project</span> <a href="https://frontia-ai.go.jp/">FRONTia</a></p>
+</section>
 <div class="hero-links"><a class="action" href="leaderboard.html#leaderboard">Explore Leaderboard <span aria-hidden="true">→</span></a></div></div>
 </div><div class="study-totals" role="group" aria-label="Study scope">
-  <a href="leaderboard.html#history" aria-label="113 historical model configurations"><b>113</b> <span>model configurations</span></a>
+  <a href="leaderboard.html#history" aria-label="113 historical models" title="Includes separate model variants and feature readouts"><b>113</b> <span>models</span></a>
   <a href="leaderboard.html#figure-five" aria-label="40 dataset benchmarks · Explore Figure 5" title="Includes separate ImageNet 1% and 10% benchmarks"><b>40</b> <span>dataset benchmarks</span></a>
   <span title="Training and evaluation experiments"><b>2,500+</b> <span>experiments</span></span>
 </div>
-<figure class="history-film" aria-label="Figure 2 · Historical transfer over time">
-  <figcaption><div><small>FIGURE 2 · HISTORICAL TRANSFER</small><h2>Image classification</h2><span class="film-metric"></span></div><div class="film-status"><strong class="film-year"></strong><button type="button" class="motion-toggle" hidden>Play motion</button></div></figcaption>
+<p class="study-question">Which vision models transfer best across tasks? <a href="#rankings">RAEv2 ranks first on ADE20K and seventh overall.</a></p>
+<figure class="history-film" id="history-animation" aria-label="Figure 2 · Historical transfer over time">
+  <figcaption><div><small>FIGURE 2 v46</small><h2>Image classification on ImageNet-1K</h2><span class="film-metric"></span></div><div class="film-status"><strong class="film-year"></strong><button type="button" class="motion-toggle" hidden>Play motion</button></div></figcaption>
   <svg role="img" aria-label="Scores by release date. The teal line shows the best score observed across all configurations up to that date."></svg>
   <div class="film-footer"><ul class="film-key" role="list" aria-label="Model families"></ul><strong class="film-best"></strong></div>
+  <a class="film-source" href="leaderboard.html#historical-evaluation">Source and evaluation conditions</a>
 </figure>
 <nav class="release-resources" aria-label="Reproduction resources">
   <a role="link" aria-disabled="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M8 12h8 M8 16h7"/></svg>arXiv paper · Coming soon</a>
   <a href="https://github.com/gatheluck/10YearVisualSSL"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5m-4-14-3 18"/></svg>Source code</a><a href="https://github.com/gatheluck/10YearVisualSSL/tree/main/methods"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2z M12 6v15"/></svg>Training recipes</a><a href="https://github.com/gatheluck/10YearVisualSSL/blob/main/docs/STEP1_WEIGHTS.md"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5z M3 7v10l9 5 9-5V7 M12 12v10"/></svg>Checkpoint guide</a><a href="#citation">Cite this paper</a></nav></section>
-<figure class="rank-preview"><figcaption><p class="eyebrow">Figure 1 · Transfer across tasks</p><h2>109 model configurations across the Basic Five</h2>
-<p>We ranked each configuration on five benchmarks for image classification, object detection, segmentation, depth estimation and video classification.</p></figcaption>
-<div class="cover-plot"><div class="cover-labels" aria-hidden="true"><span>ImageNet</span><span>COCO</span><span>ADE20K</span><span>NYUv2</span><span>SSv2</span></div><svg class="cover-matrix" viewBox="0 0 436 50" preserveAspectRatio="none" role="img" aria-label="Five rows of task ranks. Each column is a configuration, ordered by overall rank. Darker cells indicate better ranks."></svg></div>
-<p>One column per configuration, ordered by overall rank. Darker cells indicate better task ranks.</p>
-<div class="matrix-links"><a href="leaderboard.html#leaderboard">Inspect the full matrix <span aria-hidden="true">→</span></a><a href="#geometry">Why the Basic Five? <span aria-hidden="true">↓</span></a></div></figure>
+<figure class="rank-preview" id="rankings"><figcaption><p class="eyebrow">Figure 1 · Transfer across tasks</p><h2>Vision Model Rankings</h2>
+<p>Top 10 of 109 models across the <span class="keep-together">Basic Five</span> datasets (ImageNet-1K, <span class="keep-together">COCO 2017</span>, ADE20K, NYUv2, SSv2).</p></figcaption>
+<div class="standings-controls">
+  <label>Rank by<select id="preview-task">
+    <option value="overall">Overall · Basic Five</option>
+    <option value="in1k">Image classification on ImageNet-1K</option>
+    <option value="coco">Object detection on COCO 2017</option>
+    <option value="ade20k">Semantic segmentation on ADE20K</option>
+    <option value="nyuv2">Depth estimation on NYUv2</option>
+    <option value="ssv2">Video classification on SSv2</option>
+  </select></label>
+  <a class="standings-cta" href="leaderboard.html#leaderboard">View full leaderboard <span aria-hidden="true">→</span></a>
+</div>
+<p class="standings-scroll-hint">Scroll to see all five scores →</p>
+<div class="table-scroll" role="region" aria-label="Top 10 benchmark results" tabindex="0">
+  <table class="preview-standings" aria-describedby="standings-note">
+    <caption class="sr" aria-live="polite"></caption>
+    <thead><tr>
+      <th scope="col">Model <small>Training family</small></th>
+      <th scope="col" data-rank="overall">Overall <small>Rank</small></th>
+      <th scope="col">Mean rank <small>Lower is better</small></th>
+      <th scope="col" data-rank="in1k">ImageNet-1K <small>Top-1 (%) ↑</small></th>
+      <th scope="col" data-rank="coco">COCO 2017 <small>Box AP ↑</small></th>
+      <th scope="col" data-rank="ade20k">ADE20K <small>mIoU (%) ↑</small></th>
+      <th scope="col" data-rank="nyuv2">NYUv2 <small>RMSE (m) ↓</small></th>
+      <th scope="col" data-rank="ssv2">SSv2 <small>Top-1 (%) ↑</small></th>
+    </tr></thead>
+    <tbody></tbody>
+    <tfoot><tr><td colspan="8">
+      <a href="leaderboard.html"><span aria-hidden="true">…</span> See all 109 model rankings</a>
+    </td></tr></tfoot>
+  </table>
+</div>
+<p id="standings-note">Separate model variants and feature readouts count as separate entries. The Figure 1 overall ranking uses the mean of the five task ranks. Scores come from the <a href="leaderboard.html#scores">manuscript’s Figure 2 (v45)</a> under original-setting evaluation (ASIS). A dash indicates a missing score.</p>
+<a class="rankings-rationale" href="#geometry">Why the Basic Five?</a>
+</figure>
+<section id="figure-five" aria-labelledby="transfer-head"><h2 id="transfer-head">Forty settings expose different strengths.</h2></section>
 <section id="geometry"><p class="eyebrow">Figure 7 · Why the Basic Five?</p><h2>Image recognition tells only part of the story.</h2>
 <p class="basic-rationale">The Basic Five cover image recognition (ImageNet), object detection (COCO), segmentation (ADE20K), depth estimation (NYUv2) and video recognition (SSv2). Their rankings reward different properties of a representation.</p>
 <div class="geometry-spread">
@@ -50,7 +94,7 @@
 <p>For NYUv2 depth, adding local patches to whole-image agreement raises held-out rank correlation from <strong>0.01 to 0.67</strong>. On ImageNet-1K it stays at <strong>0.88</strong>. Keeping both tasks exposes a difference a recognition-only leaderboard would miss.</p>
 <table><caption>Prediction of downstream ranks · pooled held-out Spearman ρ</caption><thead><tr><th>Task</th><th>Angle¹</th><th>Image</th><th>Image + patch</th><th aria-label="Change in correlation">Change</th></tr></thead><tbody><tr><th scope="row">ImageNet-1K</th><td>0°</td><td>0.88</td><td><b>0.88</b></td><td><span class="track" style="--start:88%;--end:88%"></span></td></tr><tr><th scope="row">SSv2</th><td>16°</td><td>0.72</td><td><b>0.73</b></td><td><span class="track" style="--start:72%;--end:73%"></span></td></tr><tr><th scope="row">COCO</th><td>33°</td><td>0.51</td><td><b>0.62</b></td><td><span class="track" style="--start:51%;--end:62%"></span></td></tr><tr><th scope="row">ADE20K</th><td>61°</td><td>0.19</td><td><b>0.75</b></td><td><span class="track" style="--start:19%;--end:75%"></span></td></tr><tr><th scope="row">NYUv2</th><td>71°</td><td>0.01</td><td><b>0.67</b></td><td><span class="track" style="--start:1%;--end:67%"></span></td></tr></tbody></table>
 <p>¹ Fitted direction relative to ImageNet-1K. Agreement uses label-free nearest neighbors in ImageNet validation features, comparing pooled images with DINOv3-7B and local patches with π3. The two coordinates correlate weakly (ρ = 0.11). Task directions use measured downstream ranks. Predictions hold out each of seven model families in turn.</p>
-<p>The paper reports 104 fitted configurations, with 94 used for COCO. Results depend on the reference models and the evaluation domain. These five tasks expose complementary variation in this study; they do not establish an optimal or exhaustive task set.</p></div></div></section><section id="figure-five" aria-labelledby="transfer-head"><h2 id="transfer-head">Forty settings expose different strengths.</h2></section>
+<p>The paper reports 104 fitted configurations, with 94 used for COCO. Results depend on the reference models and the evaluation domain. These five tasks expose complementary variation in this study; they do not establish an optimal or exhaustive task set.</p></div></div></section>
 <section id="citation" aria-labelledby="citation-title">
   <div class="citation-bar">
     <h2 id="citation-title">Citation</h2>
