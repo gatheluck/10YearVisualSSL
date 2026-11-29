@@ -10,7 +10,7 @@ Open `paper-site/index.html` directly in a browser. For local HTTP preview, run 
 python3 -m http.server 8765 --bind 127.0.0.1 --directory paper-site
 ```
 
-The leaderboard opens with a searchable Figure 1 ranking table. Rank by Overall to see mean ranks, or select a Basic Five task to see its published ranks and Figure 2 v45 scores in the original units. Select a model name to compare all five tasks, a score to inspect its metric and evaluation conditions, or the arrow next to a model name for its original source. Open the heatmap or a comparison when needed. For Figure 3, the selected protocol, task and sort order are shareable via the #unified fragment. Existing parameterized Figure 3 leaderboard links remain supported. Select a score to see its metric, procedure, source and schedule note. The CSV contains the displayed cells in display order.
+The Leaderboard opens with the Figure 1 heatmap and the selected model’s five scores. Select a heatmap cell to update the scores below it. In the searchable ranking table, choose Overall to see mean ranks, or select a Basic Five task to see its published ranks and Figure 2 v45 scores in the original units. Select a model name to compare all five tasks, a score to inspect its metric and evaluation conditions, or the arrow next to a model name for its original source. Open a comparison when needed. For Figure 3, the selected protocol, task and sort order are shareable via the #unified fragment. Existing parameterized Figure 3 leaderboard links remain supported. Select a score to see its metric, procedure, source and schedule note. The CSV contains the displayed cells in display order.
 
 ## Local checks
 
