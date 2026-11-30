@@ -204,7 +204,7 @@
         <div class="evaluation-links">
           <a href="#scores">View manuscript scores</a>
           <a href="index.html#history-animation">View v46 animation</a>
-          <a href="https://github.com/gatheluck/10YearVisualSSL/blob/main/docs/PAPER_REPRODUCTION_GUIDE.md#figure-2--historical-transfer">Historical transfer reproduction guide</a>
+          <a href="https://github.com/gatheluck/VisionModelBaselines/blob/main/docs/PAPER_REPRODUCTION_GUIDE.md#figure-2--historical-transfer">Historical transfer reproduction guide</a>
         </div>
       </aside>
       <section id="history-compare" aria-label="Compare historical results">
@@ -434,7 +434,7 @@
 <div class="study" id="transfer-details"><section><h2>Transfer across tasks</h2><p>Each highlighted cell marks a first-place score among the five models in that row. Select a task for its metric, probe conditions and original model papers.</p>
 <div class="filters"><label>Probe <select id="probe"><option>LP</option><option>AP</option></select></label><label>Task family <select id="family"><option>All</option></select></label><span aria-live="polite" id="transfer-count"></span></div>
 <div class="matrix-scroll" role="region" aria-label="Scrollable task scores" tabindex="0"><table id="matrix"><caption>Measured scores in the original metric</caption><thead><tr><th scope="col">Task / metric</th></tr></thead><tbody></tbody></table></div>
-<p id="holds">The score table covers 38 of the paper’s 40 settings. SpaceNet 2 and SUN RGB-D are pending in this table. See the <a href="https://github.com/gatheluck/10YearVisualSSL/blob/main/docs/CVPR_EXTENDED_COVERAGE.md">evaluation guide</a> for their executed semantic metrics.</p></section>
+<p id="holds">The score table covers 38 of the paper’s 40 settings. SpaceNet 2 and SUN RGB-D are pending in this table. See the <a href="https://github.com/gatheluck/VisionModelBaselines/blob/main/docs/CVPR_EXTENDED_COVERAGE.md">evaluation guide</a> for their executed semantic metrics.</p></section>
 <section><p class="eyebrow">Evaluation conditions</p><h2>How to read the scores</h2><p>LP denotes linear or frozen-backbone probing with a task-specific head. AP denotes attentive probing. Each setting uses one seed. Subsets and related tasks count separately; a win count does not measure statistical significance.</p>
 <p>The paper plots percentages divided by 100 and errors mapped to 1/(1 + error), then scales each five-model group to its own maximum separately for LP and AP. This table preserves the source scores before normalization. SigLIP 2-G is the vision-language reference. The plotting source labels the RAEv2 series RAEv2-K7; exact feature-to-run correspondence remains unverified.</p></section>
 <dialog><form method="dialog"><button aria-label="Close details">Close ×</button></form><p class="eyebrow">Figure 5 · Evaluation detail</p><h2></h2><p id="conditions"></p><ul id="transfer-scores"></ul></dialog>
