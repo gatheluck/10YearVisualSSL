@@ -12,10 +12,10 @@
 
 <p align="center">
   <strong>Paper</strong> (arXiv forthcoming) ·
-  <a href="https://gatheluck.github.io/10YearVisualSSL/">Project Page</a> ·
-  <a href="https://gatheluck.github.io/10YearVisualSSL/leaderboard.html#leaderboard">Interactive rankings</a> ·
+  <a href="https://gatheluck.github.io/VisionModelBaselines/">Project Page</a> ·
+  <a href="https://gatheluck.github.io/VisionModelBaselines/leaderboard.html#leaderboard">Interactive rankings</a> ·
   <a href="#citation">Citation</a> ·
-  <a href="https://github.com/gatheluck/10YearVisualSSL/actions/workflows/tests.yml?query=branch%3Amain">Tests on main</a>
+  <a href="https://github.com/gatheluck/VisionModelBaselines/actions/workflows/tests.yml?query=branch%3Amain">Tests on main</a>
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@ SSv2 is Something-Something v2. On narrow screens, scroll within the table to se
 | 29 | PVT | 34 | 46 | 28 | 40 | 40 |
 | 30 | CLIP | 27 | 40 | 8 | 109 | 5 |
 
-[All 109 models and their exact ranks](docs/BASIC_FIVE_RANKS.md) · [Interactive rankings](https://gatheluck.github.io/10YearVisualSSL/leaderboard.html#leaderboard)
+[All 109 models and their exact ranks](docs/BASIC_FIVE_RANKS.md) · [Interactive rankings](https://gatheluck.github.io/VisionModelBaselines/leaderboard.html#leaderboard)
 
 ## Comparison settings
 
@@ -151,7 +151,7 @@ The audit found only aggregate support for VGGT-Ω COCO LP. For RAEv2 LP, the pa
 <details>
 <summary>Figure and table index</summary>
 
-Open the [interactive rankings](https://gatheluck.github.io/10YearVisualSSL/leaderboard.html#leaderboard) or use the figure index to find input data, code and verification results.
+Open the [interactive rankings](https://gatheluck.github.io/VisionModelBaselines/leaderboard.html#leaderboard) or use the figure index to find input data, code and verification results.
 
 | Figure | Question and companion tables | Instructions | Code or protocol |
 | --- | --- | --- | --- |
@@ -216,7 +216,7 @@ Open the protocol files cited in Supplement Appendix E. The table above links th
 
 ## Citation
 
-Hirokatsu Kataoka, Kohsuke Ide, Yoshihiro Fukuhara, Shumpei Takezaki, Nakamasa Inoue, Yuki M Asano and Christian Rupprecht. *Revisiting Vision Model Baselines in the Deep Learning Era*. Manuscript, 2026. [BibTeX](https://gatheluck.github.io/10YearVisualSSL/#citation)
+Hirokatsu Kataoka, Kohsuke Ide, Yoshihiro Fukuhara, Shumpei Takezaki, Nakamasa Inoue, Yuki M Asano and Christian Rupprecht. *Revisiting Vision Model Baselines in the Deep Learning Era*. Manuscript, 2026. [BibTeX](https://gatheluck.github.io/VisionModelBaselines/#citation)
 
 ```bibtex
 @unpublished{kataoka2026revisiting,

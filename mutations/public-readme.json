@@ -1,6 +1,33 @@
 {
   "targets": [
     {
+      "label": "Old leaderboard address inside the figure index",
+      "file": "README.md",
+      "old": "Open the [interactive rankings](https://gatheluck.github.io/VisionModelBaselines/",
+      "new": "Open the [interactive rankings](https://gatheluck.github.io/10YearVisualSSL/",
+      "tests": [
+        "tests.test_public_readme.PublicReadme.test_all_interactive_rankings_links_use_the_current_project_page"
+      ]
+    },
+    {
+      "label": "Old leaderboard address in the full ranking guide",
+      "file": "docs/BASIC_FIVE_RANKS.md",
+      "old": "[Interactive rankings](https://gatheluck.github.io/VisionModelBaselines/",
+      "new": "[Interactive rankings](https://gatheluck.github.io/10YearVisualSSL/",
+      "tests": [
+        "tests.test_public_readme.PublicReadme.test_all_interactive_rankings_links_use_the_current_project_page"
+      ]
+    },
+    {
+      "label": "Outdated default checkout directory",
+      "file": "OPERATING_GUIDE.md",
+      "old": "\nVisionModelBaselines/\n",
+      "new": "\n10YearVisualSSL/\n",
+      "tests": [
+        "tests.test_public_readme.PublicReadme.test_operating_guide_names_the_default_checkout_directory"
+      ]
+    },
+    {
       "label": "Wrong figure instructions",
       "file": "README.md",
       "old": "[Representation geometry](docs/PAPER_REPRODUCTION_GUIDE.md#figure-7--representation-geometry)",

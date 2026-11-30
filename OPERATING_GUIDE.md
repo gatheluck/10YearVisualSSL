@@ -151,7 +151,7 @@ checkpoint.
 shown so the shape is visible before it is built.
 
 ```
-10YearVisualSSL/
+VisionModelBaselines/
 ├── bin/                            command-line tools                exists
 │   ├── resolve-config.py             authoring config -> canonical resolved JSON
 │   ├── launch.py                     resolve, submit, verify, record

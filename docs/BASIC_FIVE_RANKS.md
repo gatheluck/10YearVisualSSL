@@ -2,7 +2,7 @@
 
 The overall rank follows the average of the five task ranks. Ties retain their published rank. Rows follow the order used in the paper’s ranking plot.
 
-[Back to the README](../README.md) · [Ranking source and checks](PAPER_REPRODUCTION_GUIDE.md#figure-1--five-task-ranks) · [Package scope](SUBMISSION_SCOPE.md) · [Interactive rankings](https://gatheluck.github.io/10YearVisualSSL/leaderboard.html#leaderboard)
+[Back to the README](../README.md) · [Ranking source and checks](PAPER_REPRODUCTION_GUIDE.md#figure-1--five-task-ranks) · [Package scope](SUBMISSION_SCOPE.md) · [Interactive rankings](https://gatheluck.github.io/VisionModelBaselines/leaderboard.html#leaderboard)
 
 <details>
 <summary>Heatmap for all 109 models</summary>
