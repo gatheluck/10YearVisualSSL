@@ -71,7 +71,7 @@ const { chromium } = require("playwright");
     for (const [label,path] of [["Source code",""],["Training recipes","/tree/main/methods"],["Checkpoint guide","/blob/main/docs/STEP1_WEIGHTS.md"]]) {
       const icon=resources.getByRole("link",{name:label}).locator("svg[aria-hidden=true]");
       assert.ok(await icon.isVisible(),label+" has a decorative icon");
-      assert.equal(await resources.getByRole("link",{name:label}).getAttribute("href"),"https://github.com/gatheluck/10YearVisualSSL"+path);
+      assert.equal(await resources.getByRole("link",{name:label}).getAttribute("href"),"https://github.com/gatheluck/VisionModelBaselines"+path);
     }
     const plot = hero.locator(".history-film svg");
     assert.equal(await plot.count(), 1, "Overview must play the historical chart");
