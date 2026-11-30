@@ -397,3 +397,11 @@ button[aria-expanded="true"] .disclosure-mark::after { content:" −"; }
   #leaderboard.overall-ranks .rank-scroll #rank-components { text-align: left; }
   #leaderboard.overall-ranks .rank-scroll .task-ranks { padding-top: 4px; }
 }
+
+.frontia-credit { display: flex; align-items: center; gap: 32px; padding: 28px; background: white; color: #172526; }
+.frontia-credit a { display: block; flex: none; }
+.frontia-credit img { display: block; width: 160px; height: auto; }
+.frontia-credit p { margin: 0; max-width: 68ch; }
+@media (max-width: 600px) {
+  .frontia-credit { align-items: flex-start; flex-direction: column; gap: 20px; padding: 20px; }
+}
