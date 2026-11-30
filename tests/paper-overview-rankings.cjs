@@ -11,7 +11,7 @@ const { chromium } = require("playwright");
     const panel = page.locator(".rank-preview");
     assert.equal(await panel.getByRole("heading", { name: "Vision Model Rankings" }).count(), 1);
     assert.deepEqual(await page.locator("main > [id]").evaluateAll(nodes => nodes.map(n => n.id)),
-      ["rankings", "figure-five", "geometry", "citation"]);
+      ["rankings", "figure-five", "geometry", "acknowledgments", "citation"]);
     assert.equal(await panel.getByRole("img", { name: /Five rows of task ranks/ }).count(), 0);
     const caption = panel.locator("figcaption");
     const datasets = "ImageNet-1K, COCO 2017, ADE20K, NYUv2, SSv2";
