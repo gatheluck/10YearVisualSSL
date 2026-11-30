@@ -14,7 +14,9 @@ const profiles = [
 ];
 
 const frontia = "https://frontia-ai.go.jp/";
-const site = pathToFileURL(path.resolve(__dirname, "../paper-site") + path.sep);
+const site = process.env.ATTRIBUTION_HOME
+  ? new URL(process.env.ATTRIBUTION_HOME)
+  : pathToFileURL(path.resolve(__dirname, "../paper-site") + path.sep);
 
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH });
@@ -64,6 +66,32 @@ const site = pathToFileURL(path.resolve(__dirname, "../paper-site") + path.sep);
       assert.ok(await authors.getByText("Related project", { exact: true }).isVisible());
       assert.equal(await authors.locator("img").count(), 0);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      const acknowledgmentUrl = new URL("index.html#acknowledgments", site).href;
+      await authors.getByRole("link", { name: "Acknowledgments", exact: true }).click();
+      assert.equal(page.url(), acknowledgmentUrl);
+
+      await page.goto(new URL("leaderboard.html", site).href);
+      const acknowledgment = page.getByRole("contentinfo").getByRole("link", { name: "Acknowledgments", exact: true });
+      if (width < 1280) {
+        await acknowledgment.tap();
+      } else {
+        await page.getByRole("link", { name: "Authors and related project" }).focus();
+        await page.keyboard.press("Tab");
+        assert.ok(await acknowledgment.evaluate(el => el === document.activeElement && el.matches(":focus-visible")));
+        await page.keyboard.press("Enter");
+      }
+      await page.waitForURL(acknowledgmentUrl, { timeout: 5000 });
+      const section = page.getByRole("region", { name: "Acknowledgments" });
+      const logo = section.getByRole("img", { name: "FRONTia", exact: true });
+      assert.equal(await section.getByRole("link", { name: "FRONTia" }).getAttribute("href"), frontia);
+      assert.ok(await logo.evaluate(el => el.complete && el.naturalWidth > 0));
+      const box = await logo.boundingBox();
+      const copy = section.getByRole("paragraph");
+      assert.match(await copy.innerText(), /conducted under FRONTia/);
+      assert.match(await copy.innerText(), /METI.*NEDO/);
+      const copyBox = await copy.boundingBox();
+      assert.ok(box.width >= 120 && box.x >= box.height && box.x + box.width <= width - box.height);
+      assert.ok(width < 600 ? copyBox.y >= box.y + 1.5 * box.height : copyBox.x >= box.x + box.width + box.height / 2);
       await page.close();
     }
   } finally {
