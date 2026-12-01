@@ -10,7 +10,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGE = 'https://gatheluck.github.io/10YearVisualSSL/'
+PAGE = 'https://gatheluck.github.io/VisionModelBaselines/'
 TITLE = 'Revisiting Vision Model Baselines in the Deep Learning Era'
 LINK = re.compile(r'\[([^]\n]+)\]\(([^)]+)\)')
 HTML_LINK = re.compile(r'<a href="([^"]+)">([^<]+)</a>')
@@ -33,7 +33,7 @@ class PublicReadme(unittest.TestCase):
         self.assertEqual(links.get('Citation'), '#citation')
         self.assertEqual(links.get('BibTeX'), PAGE + '#citation')
         self.assertEqual(links.get('Tests on main'),
-                         'https://github.com/gatheluck/10YearVisualSSL/actions/workflows/tests.yml?query=branch%3Amain')
+                         'https://github.com/gatheluck/VisionModelBaselines/actions/workflows/tests.yml?query=branch%3Amain')
         citation = self.text.split('## Citation\n')[1].split('\n## ')[0]
         self.assertIn('Hirokatsu Kataoka, Kohsuke Ide, Yoshihiro Fukuhara, Shumpei Takezaki, '
                       'Nakamasa Inoue, Yuki M Asano and Christian Rupprecht.', citation)
@@ -58,6 +58,28 @@ class PublicReadme(unittest.TestCase):
             self.assertIn(fragment, anchors((ROOT / path).read_text()))
             self.assertEqual(source[1], expected)
             self.assertTrue((ROOT / source[1]).exists(), source)
+
+    def test_all_interactive_rankings_links_use_the_current_project_page(self):
+        documents = {
+            'README.md': self.text,
+            'docs/BASIC_FIVE_RANKS.md': (ROOT / 'docs/BASIC_FIVE_RANKS.md').read_text(),
+        }
+        for filename, document in documents.items():
+            with self.subTest(filename=filename):
+                links = LINK.findall(document) + [
+                    (label, target) for target, label in HTML_LINK.findall(document)
+                ]
+                ranking_targets = [target for label, target in links
+                                   if label.casefold() == 'interactive rankings']
+                self.assertTrue(ranking_targets, filename)
+                self.assertEqual(set(ranking_targets), {PAGE + 'leaderboard.html#leaderboard'})
+
+    def test_operating_guide_names_the_default_checkout_directory(self):
+        guide = (ROOT / 'OPERATING_GUIDE.md').read_text()
+        layout = guide.split('## Repository layout\n', 1)[1]
+        tree = re.search(r'^\x60\x60\x60\n([^\n]+)\n├── bin/', layout, re.M)
+        self.assertIsNotNone(tree, 'The repository layout must show its root directory')
+        self.assertEqual(tree[1], PAGE.rstrip('/').rsplit('/', 1)[1] + '/')
 
     def test_local_links_and_full_operating_guide(self):
         links = dict(LINK.findall(self.text))

@@ -508,7 +508,7 @@ class TestSubmissionArchive(unittest.TestCase):
     def test_root_readme_can_reference_license_without_duplicating_notice(self):
         source = (TOOL.parents[1]/'README.md').read_text()
         reviewer = (TOOL.parents[1]/'docs/templates/CVPR_REVIEWER_README.md').read_text()
-        self.assertIn('https://gatheluck.github.io/10YearVisualSSL/', source)
+        self.assertIn('https://gatheluck.github.io/VisionModelBaselines/', source)
         citation = source.split('## Citation\n', 1)[1].lstrip().split('. *', 1)[0]
         authors = re.split(r', | and ', citation)
         self.assertEqual(len(authors), 7)
